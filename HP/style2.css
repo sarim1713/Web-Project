@@ -1,0 +1,417 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+/* Variables CSS */
+:root {
+    --header-height: 3.5rem;
+
+    /* Colors */
+    /* Color mode HSL(hue, saturation, lightness) */
+    --first-color:hsl(230, 62%, 56%);
+    --title-color:hsl(230, 70%, 16%);
+    --text-color:hsl(230, 16%, 45%);
+    --border-color:hsl(230, 50%, 90%);
+    --white-color:hsl(0, 0%, 100%);
+    --body-color:hsl(230, 100%, 96%);
+    --container-color:hsl(230, 100%, 97%);
+    --color: hsl(232, 63%, 79%);
+
+    /* Font and typography */
+    /* .5rem = 8px | 1rem = 16px */
+    --body-font: "Open Sans", sans-serif;
+    --second-font: "Lora", serif;
+    --third-font: "Kantumruy Pro", sans-serif;
+    --biggest-font-size: 2rem;
+    --h1-font-size: 1.5rem;
+    --h2-font-size: 1.25rem;
+    --h3-font-size: 1rem;
+    /* --normal-font-size: 938rem;
+    --small-font-size: 813rem;
+    --smaller-font-size: 75rem; */
+
+    /* Font Weight */
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-semi-bold: 600;
+
+    /* z index */
+    --z-tootip: 10;
+    --z-fixed: 100;
+}
+
+/* Responsive typography */
+@media screen and (min-width: 1150px) {
+    :root {
+        --biggest-font-size: 3.5rem;
+         --hi-font-size: 2.25rem;
+        --h2-font-size: 1.5rem;
+        --h3-font-size: 1.25rem;
+        /* --normal-font-size: 1rem;
+        --small-font-size: 875rem;
+        --smaller-font-size: 813rem; */
+    }
+}
+
+
+
+/* Base */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body,
+input,
+button {
+    font-family: var(--body-font);
+    font-size: var(--normal-font-size);
+}
+
+body {
+    background-color: var(--body-color);
+    color: var(--text-color);
+    transition: background-color .4s;
+}
+
+input,
+button {
+    border: none;
+    outline: none;
+}
+
+h1, h2, h3, h4 {
+    color: var(--title-color);
+    font-family: var(--second-font);
+    font-family: var(--third-font);
+    font-weight: var(--font-medium);
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Reusable css classes */
+.container {
+    max-width: 1220px;
+    margin-inline: 2rem;
+}
+
+.home-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.grid {
+    display: grid;
+    gap: 2rem;
+}
+
+.section {
+    padding-block: 5rem 1rem;
+}
+
+.section-title {
+    text-align: center;
+    font-size: var(--h1-font-size);
+    font-family: var(--second-font);
+    font-family: var(--third-font);
+    margin-bottom: 2rem;
+}
+
+.main {
+    overflow: hidden;
+}
+
+/* Header and Nav */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--body-color);
+    z-index: var(--z-fixed);
+    transition: box-shadow .4s, background-color .4s;
+    
+}
+
+.nav {
+    height: var(--header-height);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_logo {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    color: var(--first-color);
+    font-weight: var(--font-medium);
+}
+
+.nav_list {
+    display: flex;
+    gap: 4rem;
+}
+
+.nav_link {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.nav_action {
+    display: flex;
+    gap: 1rem;
+}
+
+.search {
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: var(--z-fixed);
+    background-color: hsla(230, 12%, 96%, .6);
+    backdrop-filter: blur(16px);
+    padding: 8rem 1.5rem;
+    transition: top .4s;
+}
+
+.search_form {
+    display: flex;
+    align-items: center;
+    column-gap: .5rem;
+    background-color: var(--container-color);
+    border: 2px solid var(--border-color);
+    padding-inline: 1rem;
+}
+
+.search-icon {
+    font-size: 1.25rem;
+    color: var(--title-color);
+}
+
+.search-input {
+    width: 100%;
+    padding-block: 1rem;
+    background-color: var(--container-color);
+    color: var(--text-color);
+}
+
+.button_login {
+    width: 100%;
+    cursor: pointer;
+}
+
+.search-close {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 2rem;
+    color: var(--title-color);
+    cursor: pointer;
+}
+
+.show-search {
+    top: 0;
+}
+
+/* Login */
+.login {
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: var(--z-fixed);
+    background-color: hsla(230, 12%, 96%, .6);
+    backdrop-filter: blur(16px);
+    align-items: center;
+    padding: 1.5rem;
+    text-align: center;
+    transition: top .4s;
+}
+
+.login_form {
+    background-color: var(--container-color);
+    padding: 2rem 1.5rem;
+    border: 2px solid var(--body-color);
+    row-gap: 1.25rem;
+}
+
+.login_title {
+    font-size: var(--h2-font-size);
+}
+
+.login_group {
+    row-gap: 1.25rem;
+}
+
+.login_label {
+    display: block;
+    text-align: initial;
+    color: var(--title-color);
+    font-weight: var(--font-medium);
+    margin-bottom: .25rem;
+}
+
+.login_input {
+    width: 100%;
+    background-color: var(--container-color);
+    border: 2px solid var(--border-color);
+    padding: 1rem;
+    color: var(--text-color);
+}
+
+.login_signup,
+.login_forgot {
+    display: block;
+    font-size: var(--small-font-size);
+}
+
+.login_signup {
+    margin-bottom: .5rem;
+}
+
+.login_signup a{
+    columns: var(--first-color);
+    font-weight: var(--font-medium);
+}
+
+.login_forgot {
+    color: var(--first-color);
+    margin-bottom: 1.25rem;
+}
+
+.login_close {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 2rem;
+    color: var(--title-color);
+    cursor: pointer;
+}
+
+.show-login {
+    top: 0;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--first-color);
+    color: var(--white-color);
+    font-weight: var(--font-semi-bold);
+    padding: 1rem 1.5rem;
+    transition: box-shadow .4s;
+}
+
+.button:hover {
+    box-shadow: 0 4px 32px hsla(230, 72%, 32%, .4);
+}
+
+.details-content {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 20px;
+}
+
+.book-cover {
+    width: 400px;
+}
+
+.book-info {
+    width: 80%;
+    font-family: var(--third-font);
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    font-size: var(--h2-font-size);
+}
+
+.author {
+    font-weight: 600;
+}
+
+.subPics{
+    width: 400px;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    column-gap: .5rem;
+    color: var(--first-color);
+    font-size: var(--h3-font-size0);
+    font-family: var(--second-font);
+    margin-bottom: 1.25rem;
+}
+
+.footer {
+    padding-top: 10px;
+    background-color: var(--color);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-logo i {
+    font-size: 1.25rem;
+}
+
+.footer-data {
+    gap: 3rem 2rem;
+    display: flex;
+    
+}
+
+.footer-title {
+    font-size: var(--h3-font-size);
+    margin-bottom: 1.25rem;
+}
+
+.footer-links{
+    display: grid;
+    row-gap: .5rem;
+}
+
+.footer-link {
+    color: var(--text-color);
+    transition: color .4s;
+}
+
+.footer-info{
+    font-style: normal;
+}
+
+.footer-social {
+    display: flex;
+    column-gap: 1.25rem;
+}
+
+.footer-social-link {
+    font-size: 1.25rem;
+    color: var(--first-color);
+}

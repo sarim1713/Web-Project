@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- FavIcon -->
+    <link rel="shortcut icon" href="HP/img">
+    <!-- RemixIcon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8.4.7/swiper-bundle.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>HP</title>
+
+</head>
+
+<body>
+    <!-- Header -->
+     <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav_logo">
+                <i class="ri-book-shelf-line"></i> Bookworm
+            </a>
+
+            <div class="nav_menu">
+                <ul class="nav_list">
+                    <li class="nav_item">
+                        <a href="#home" class="nav_link">
+                            <i class="ri-home-3-line"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="nav_item">
+                        <a href="#book" class="nav_link">
+                            <i class="ri-book-3-line"></i>
+                            <span>Book</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav_action">
+                <!-- Search button -->
+                <i class="ri-search-line search-button" id="search-button"></i>
+
+                <!-- Login button -->
+                 <i class="ri-user-line login-button" id="login-button"></i>
+
+                <!-- Theme button -->
+                 <i class="ri-moon-line change-theme" id="theme-button"></i>
+                 
+            </div>
+        </nav>
+     </header>
+    <!-- Search -->
+     <div class="search" id="search-content">
+        <form action="" class="search_form">
+            <i class="ri-search-line search-icon"></i>
+            <input type="search" placeholder="What are you looking for?" class="search-input">
+        </form>
+
+        <i class="ri-close-line search-close" id="search-close"></i>
+     </div>
+    <!-- Login -->
+     <div class="login grid" id="login-content">
+        <form action="" class="login_form grid">
+            <h3 class="login_title">Log In</h3>
+
+            <div class="login_group grid">
+                <div>
+                    <label for="login-email" class="login_label">Email</label>
+                    <input type="email" placeholder="Write your email" id="login-email" class="login_input">
+                </div>
+
+                <div>
+                    <label for="login-pass" class="login_label">Password</label>
+                    <input type="password" placeholder="Enter your password" id="login-pass" class="login_input">
+                </div>
+            </div>
+
+            <div>
+                <span class="login_signup">
+                    You do not have an account yet? <a href="#">Sign up</a>
+                </span>
+
+                <a href="#" class="login_forgot">
+                    You forgot your password
+                </a>
+
+                <button type="submit" class="login_button button">Log In</button>
+            </div>
+        </form>
+
+        <i class="ri-close-line login_close" id="login-close"></i>
+     </div>
+    <!-- Main -->
+     <main class="main">
+        <section class="home section" id="home">
+            <div class="home-container container grid">
+                <div class="home-data">
+                    <h1 class="home-title">
+                        Browse & <br>
+                        Select Books
+                    </h1>
+
+                    <p class="home-description">
+                        Explore our books that match your taste
+                    </p>
+
+                    <a href="#" class="button">Explore Now</a>
+                </div>
+
+                <div class="home-images">
+                    <div class="home-swiper swiper">
+                        <div class="swiper-wrapper">
+                            <article class="home-article swiper-slide">
+                                <img src="img/image1.png" alt="image" class="home-img">
+                            </article>
+
+                            <article class="home-article swiper-slide">
+                                <img src="img/image2.png" alt="image" class="home-img">
+                            </article>
+
+                            <article class="home-article swiper-slide">
+                                <img src="img/image3.png" alt="image" class="home-img">
+                            </article>
+
+                            <article class="home-article swiper-slide">
+                                <img src="img/image4.png" alt="image" class="home-img">
+                            </article>
+
+                            <article class="home-article swiper-slide">
+                                <img src="img/image5.png" alt="image" class="home-img">
+                            </article>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="services section">
+            <div class="services-container container grid">
+                <article class="services-card">
+                    <i class="ri-truck-line"></i>
+                    <h3 class="services-title">Free Shipping</h3>
+                    <p class="services-description">Order More Than $100</p>
+                </article>
+
+                <article class="services-card">
+                    <i class="ri-customer-service-2-line"></i>
+                    <h3 class="services-title">24/7 Support</h3>
+                    <p class="services-description">Call Us Anytime</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured section" id="featured">
+            <h2 class="section-title">
+                Featured Books
+            </h2>
+
+            <div class="featured-container container">
+                <div class="featured-swiper swiper">
+                    <div class="swiper-wrapper">
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book1.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">Tomorrow With You</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="index2.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book2.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">The Story Before The Sunset</h2>
+                            <div class="featured-prices">$8.50</div>
+
+                            <a href="book-details.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book3.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">You, The Last Page</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="index1.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book4.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">កូនអុកសម្ងាត់​ វគ្គ២</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="book-details.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book5.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">កូនអុកសម្ងាត់ វគ្គ១</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="book-details.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book7.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">ផ្កាត្បូងទទឹម</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="book-details.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book8.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">ផ្កាត្បូងទទឹមៈ លម្អងព្រិលពន្លឺ</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="book-details.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book9.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">ស្នេហានេះចាស់ទុំរៀបចំអោយ</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="book-details.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book10.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">មុនថ្ងៃហៀបលិច - Sunset's Dairy</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="book-details.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book11.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">ពិភពពីរ មួយថ្ងៃជាមួយអ្នក</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="book-details.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+
+                        <article class="featured-card swiper-slide">
+                            <img src="img/book12.jpg" alt="image" class="featured-img">
+
+                            <h2 class="featured-title">គូបញ្ឆោត - Chemistry of Deception</h2>
+                            <div class="featured-prices">$8.00</div>
+
+                            <a href="book-details.html" class="button">Read More</a>
+                            <div class="featured-action">
+                                <button><i class="ri-search-line"></i></button>
+                                <button><i class="ri-heart-3-line"></i></button>
+                                <button><i class="ri-eye-line"></i></button>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+     </main>
+
+     <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container container grid">
+            <div class="logoFooter">
+                <a href="#" class="footer-logo">
+                    <i class="ri-book-shelf-line"></i>
+                </a>
+
+                <p class="footer-description">
+                    Find and explore your favourite <br>
+                    books here.
+                </p>
+            </div>
+
+            <div class="footer-data grid">
+                <div>
+                    <h3 class="footer-title">About</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="#" class="footer-link">Privacy policy</a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="footer-link">Terms of services</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Company</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="#" class="footer-link">Help center</a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="footer-link">Community</a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="footer-link">Our team</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Contact</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <address class="footer-info">
+                                BT, Chanka Mon <br>
+                                Phnompenh
+                            </address>
+                        </li>
+                        <li>
+                            <address class="footer-info">
+                                bookworm@gmail.com <br>
+                                097-123-456
+                            </address>
+                        </li>
+                        
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Social</h3>
+                    
+                    <div class="footer-social">
+                        <a href="" target="_bank" class="footer-social-link">
+                            <i class="ri-facebook-circle-line"></i>
+                        </a>
+
+                        <a href="" target="_bank" class="footer-social-link">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+
+                        <a href="" target="_bank" class="footer-social-link">
+                            <i class="ri-telegram-line"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+     <script src="https://cdn.jsdelivr.net/npm/swiper@8.4.7/swiper-bundle.min.js"></script>
+
+     <script src="main.js"></script>
+</body>
+</html>
